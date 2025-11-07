@@ -1,0 +1,22 @@
+INSERT INTO staffs (full_name, email, role)
+VALUES
+    ('Nguyễn Văn An',      'an.nguyenvan@ttp.com.vn',       'staff'),
+    ('Trần Thị Bình',      'binh.tranthi@ttp.com.vn',       'user'),
+    ('Lê Quốc Huy',        'quochuy.le@ttp.com.vn',         'user'),
+    ('Phạm Thu Hà',        'thuha.pham@ttp.com.vn',         'staff'),
+    ('Đỗ Minh Khoa',       'minhkhoa.do@ttp.com.vn',        'staff'),
+    ('Vũ Ngọc Lan',        'ngoclan.vu@ttp.com.vn',         'user'),
+    ('Bùi Quang Khải',     'quangkhai.bui@ttp.com.vn',      'user'),
+    ('Hoàng Mai Anh',      'maianh.hoang@ttp.com.vn',       'staff'),
+    ('Đặng Gia Bảo',       'giabao.dang@ttp.com.vn',        'user'),
+    ('Phan Thúy Vy',       'thuyvy.phan@ttp.com.vn',        'staff'),
+    ('Tạ Hữu Phước',       'huuphuoc.ta@ttp.com.vn',        'user'),
+    ('Nguyễn Hải Yến',     'haiyen.nguyen@ttp.com.vn',      'staff'),
+    ('Trương Đình Long',   'dinhlong.truong@ttp.com.vn',    'user'),
+    ('Mai Hồng Nhung',     'hongnhung.mai@ttp.com.vn',      'staff'),
+    ('Lý Thanh Tùng',      'thanhtung.ly@ttp.com.vn',       'user'),
+    ('Huỳnh Kim Oanh',     'kimoanh.huynh@ttp.com.vn',      'staff'),
+    ('Phùng Anh Tuấn',     'anhtuan.phung@ttp.com.vn',      'user'),
+    ('Cao Nhật Minh',      'nhatminh.cao@ttp.com.vn',       'user'),
+    ('Kiều Bảo Trâm',      'baotram.kieu@ttp.com.vn',       'staff'),
+    ('Võ Đức Thịnh',       'ducthinh.vo@ttp.com.vn',        'user');
